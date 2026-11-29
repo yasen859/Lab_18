@@ -57,7 +57,7 @@ int main(void) {
         input_train(&trains[i]);
     }
 
-    const int LIMIT = 7 * 60 + 20; 
+    int LIMIT = 7 * 60 + 20; 
 
     printf("\n=== Поезда, время в пути более 7:20 ===\n");
     int found = 0;
