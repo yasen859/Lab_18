@@ -17,7 +17,7 @@ void input_train(Train* t) {
     getchar();
     printf("Пункт прибытия: ");
     fgets(t->dest, sizeof(t->dest), stdin);
-    t->dest[strcspn(t->dest, "\n")] = '\0';
+    
     printf("Время прибытия (чч:мм): ");
     scanf("%d:%d", &t->arr_h, &t->arr_m);
     getchar();
